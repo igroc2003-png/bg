@@ -146,8 +146,8 @@ func sendMessage(ctx context.Context, api *maxbot.Api, chatID int64, text string
 func main() {
 	ctx := context.Background()
 
-    //token := "f9LHodD0cOIybjHaIz-5mh2cVx7vh9_jrB7eb1XWmgKlm-AEUQaSAJcM9cwB6fN1sCEtO_LIuo2KhG-ydmo7" //рабочий
-	token := "f9LHodD0cOLnPVhdWZJf_f5Yl3F5KPJbHsjJg5mErrxLj51fXXPpEMK8DDne3oRIvDgHFQiSJxIJqm1JuaTO" //тест
+    token := "f9LHodD0cOIybjHaIz-5mh2cVx7vh9_jrB7eb1XWmgKlm-AEUQaSAJcM9cwB6fN1sCEtO_LIuo2KhG-ydmo7" //рабочий
+	//token := "f9LHodD0cOLnPVhdWZJf_f5Yl3F5KPJbHsjJg5mErrxLj51fXXPpEMK8DDne3oRIvDgHFQiSJxIJqm1JuaTO" //тест
 
 	api, err := maxbot.New(token)
 	if err != nil {
